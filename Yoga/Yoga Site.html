@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenFlow Yoga</title>
+  <!-- Smooth fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Raleway:wght@400;500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Calm pastel shades for harmony */
+      --primary-light: #D6F0F0;
+      --primary-medium: #A8E0E0;
+      --primary-dark: #5CB6B6;
+      --secondary-light: #FFE5D9;
+      --secondary-medium: #FFCDB2;
+      --secondary-dark: #FFB592;
+      --accent-lavender: #D9C2FF;
+      --accent-peach: #FFD1BA;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      transition: all 0.5s ease;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--primary-light);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+ /* Hero section */
+header {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background: url("https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=1600") no-repeat center center/cover;
+}
+
+    header::after {
+      content:"";
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: rgba(255,255,255,0.3);
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      padding: 20px;
+      animation: breathe 6s ease-in-out infinite;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 3rem;
+      margin-bottom: 15px;
+      color: var(--primary-dark);
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-family: 'Raleway', sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      color: var(--text-dark);
+    }
+
+    .cta-btn {
+      padding: 15px 40px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(135deg, var(--secondary-light), var(--secondary-medium));
+      cursor: pointer;
+      color: var(--text-dark);
+    }
+
+    .cta-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(255,193,178,0.5);
+    }
+
+    /* Section styles */
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+      background: var(--primary-light);
+    }
+
+    section:nth-child(even) {
+      background: var(--primary-medium);
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: var(--primary-dark);
+    }
+
+    section p {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-dark);
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+    }
+
+    /* Image sections */
+    .image-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin: 40px 0;
+    }
+
+    .image-card {
+      flex: 1 1 300px;
+      min-width: 250px;
+      height: 250px;
+      border-radius: 15px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      animation: breathe 6s ease-in-out infinite;
+    }
+
+    .image-card::after {
+      content: "";
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background: rgba(255,255,255,0.15);
+      border-radius: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      padding: 30px;
+      text-align: center;
+      color: var(--primary-light);
+      font-size: 0.9rem;
+    }
+
+    @keyframes breathe {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+
+    /* Hover breathing for sections and images */
+    section:hover, .image-card:hover {
+      transform: scale(1.01);
+    }
+
+    /* Responsiveness */
+    @media(max-width:768px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .cta-btn { padding: 12px 30px; font-size: 1rem; }
+      .image-card { height: 200px; }
+      section { padding: 60px 15px; }
+    }
+
+    @media(max-width:480px) {
+      .hero h1 { font-size: 1.6rem; }
+      .hero p { font-size: 0.95rem; }
+      .image-card { height: 180px; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <div class="hero">
+      <h1>ZenFlow Yoga</h1>
+      <p>Slow down, breathe deeply, and reconnect with your body and mind. Join our yoga classes designed to balance and soothe.</p>
+      <button class="cta-btn">Join a Class</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section>
+    <h2>About ZenFlow</h2>
+    <p>ZenFlow Yoga offers a peaceful environment with expert instructors. Our goal is to help you achieve balance, reduce stress, and increase mindfulness through gentle yoga flows and meditation practices.</p>
+    <div class="image-section">
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/3758056/pexels-photo-3758056.jpeg');"></div>
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/834893/pexels-photo-834893.jpeg');"></div>
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/866023/pexels-photo-866023.jpeg');"></div>
+    </div>
+  </section>
+
+  <!-- Classes Section -->
+  <section>
+    <h2>Our Classes</h2>
+    <p>We offer beginner, intermediate, and advanced classes, including Vinyasa, Hatha, Yin, and Restorative yoga. Each session is carefully crafted to match your pace and needs.</p>
+    <div class="image-section">
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/868483/pexels-photo-868483.jpeg');"></div>
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/3823076/pexels-photo-3823076.jpeg');"></div>
+      <div class="image-card" style="background-image: url('https://images.pexels.com/photos/3757955/pexels-photo-3757955.jpeg');"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section>
+    <h2>Contact Us</h2>
+    <p>Ready to begin your yoga journey? Contact us to schedule a class or get more information.</p>
+    <button class="cta-btn">Contact Now</button>
+  </section>
+
+  <footer>
+    © 2025 ZenFlow Yoga. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
